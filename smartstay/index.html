@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find Your Space. Feel at Home. | SmartStay SL</title>
+<meta name="description" content="SmartStay SL – find affordable, safe student accommodation near your university or college in Sierra Leone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ HEADER / NAVIGATION ============ -->
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">STAYSMART SL</a>
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false">Menu</button>
+    <nav class="nav" aria-label="Main"><a href="index.html" class="active" aria-current="page">Home</a><a href="about.html">About</a><a href="accommodation.html">Accommodation</a><a href="services.html">Services</a><a href="contact.html">Contact</a></nav>
+    <div class="auth">
+      <a class="btn-login" href="login.html">Login</a>
+      <a class="btn-register" href="register.html">Register</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-box">
+        <h1>Find Your Space.<br>Feel at home.</h1>
+        <p>Affordable student rooms near your campus.</p>
+        <div class="hero-actions">
+          <a class="btn btn-black" href="accommodation.html">Find Accommodation</a>
+          <a class="btn" href="#how">How it works</a>
+        </div>
+      </div>
+      <div class="hero-photos">
+        <img src="images/room-study.jpg" alt="Student room with a desk and a bed">
+        <img src="images/room-desk.jpg" alt="Tidy student room">
+        <img src="images/students-studying.jpg" alt="Students studying together">
+      </div>
+    </div>
+
+    <!-- Search bar (sends the student to the Accommodation page) -->
+    <form class="searchbar" id="homeSearch" role="search">
+      <div class="field"><label for="hLoc">Location/School</label><input id="hLoc" name="location" type="text" placeholder="e.g. Lumley"></div>
+      <div class="field"><label for="hPrice">Price range</label><input id="hPrice" name="price" type="number" min="0" step="100" placeholder="Max price, e.g. 2000"></div>
+      <div class="field"><label for="hType">Room Type</label>
+        <select id="hType" name="roomtype"><option value="">Any</option><option>Single room</option><option>Shared room</option><option>Self-contained</option></select></div>
+      <button class="btn btn-black" type="submit">Search</button>
+    </form>
+  </div>
+</section>
+
+<!-- ============ THREE FEATURE CARDS ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="feature-grid">
+      <article class="feature"><img src="images/room-bright.jpg" alt="A bright student room"><div><h3>Browse Rooms</h3><p>Compare locations and prices in one place.</p></div></article>
+      <article class="feature"><img src="images/room-desk-2.jpg" alt="Student room with a study desk"><div><h3>Clear Information</h3><p>See room details before you enquire.</p></div></article>
+      <article class="feature"><img src="images/students-studying.jpg" alt="Students studying together"><div><h3>Contact providers</h3><p>Request a viewing directly.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED ROOMS (filled in by js/main.js) ============ -->
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="section-title">Featured rooms</h2>
+    <p class="section-sub">A few of our sample listings. <a href="accommodation.html"><strong>See all rooms &rarr;</strong></a></p>
+    <div class="listing-grid" id="featuredRooms"></div>
+  </div>
+</section>
+
+<!-- ============ HOW SMARTSTAY WORKS ============ -->
+<section class="section how" id="how">
+  <div class="wrap">
+    <h2>How SmartStay works</h2>
+    <div class="steps">
+      <div class="step"><img src="images/room-yellow.jpg" alt=""><div><h3>1. Search</h3><p>Enter school, prices and room type</p></div></div>
+      <div class="step"><img src="images/room-shared-congo.jpg" alt=""><div><h3>2. Compare</h3><p>See photo, price and location</p></div></div>
+      <div class="step"><img src="images/room-window.jpg" alt=""><div><h3>3. Contact</h3><p>Select a room and send an enquiry</p></div></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ CALL TO ACTION ============ -->
+<section class="cta">
+  <h2>Ready to find your room?</h2>
+  <p>Create a free student account to save listings and send enquiries</p>
+  <a class="btn btn-white" href="register.html">Register Now</a>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div><span class="f-logo">SmartStay</span><p class="f-tag">Find your space.</p><p class="f-tag">Feel at home.</p></div>
+      <div><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="accommodation.html">Find Accommodation</a></li></ul></div>
+      <div><h4>Support</h4><ul><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact us</a></li><li><a href="login.html">Login/Register</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li>info@smartstay.example</li><li>+232 000 000</li><li>Freetown, Sierra Leone</li></ul></div>
+    </div>
+    <p class="footer-bottom">&copy; 2026 SmartStay SL. Student accommodation finder for Sierra Leone. Listings shown are sample data.</p>
+  </div>
+</footer>
+
+<!-- ============ SCRIPTS ============ -->
+<script src="js/data.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
